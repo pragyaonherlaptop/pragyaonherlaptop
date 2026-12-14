@@ -27,9 +27,9 @@ i'm particularly interested in opportunities across technology, product, growth,
 ## 02 · my repo galaxy .𖥔 ݁ ˖
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/galaxy.svg?v=20261213">
-  <source media="(prefers-color-scheme: light)" srcset="assets/galaxy-light.svg?v=20261213">
-  <img src="assets/galaxy.svg?v=20261213" alt="My repositories drawn as planets" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/galaxy.svg?v=20261214">
+  <source media="(prefers-color-scheme: light)" srcset="assets/galaxy-light.svg?v=20261214">
+  <img src="assets/galaxy.svg?v=20261214" alt="My repositories drawn as planets" width="100%">
 </picture>
 
 <sub>planet size = commits this year · color = main language · little stars = commits · rebuilt every night</sub>
@@ -40,7 +40,8 @@ i'm particularly interested in opportunities across technology, product, growth,
 <a href="https://github.com/pragyaonherlaptop/PassForge"><b>PassForge</b></a> · 34 commits · Python<br>
 <a href="https://github.com/pragyaonherlaptop/hananinatte"><b>hananinatte</b></a> · 24 commits · C<br>
 <a href="https://github.com/pragyaonherlaptop/everytime-clock"><b>everytime-clock</b></a> · 13 commits · JavaScript<br>
-<a href="https://github.com/pragyaonherlaptop/galaxiousa"><b>galaxiousa</b></a> · 8 commits · CSS
+<a href="https://github.com/pragyaonherlaptop/galaxiousa"><b>galaxiousa</b></a> · 8 commits · CSS<br>
+<a href="https://github.com/pragyaonherlaptop/agentest"><b>agentest</b></a> · 1 commits · Python
 </sub>
 <!-- PLANETS:END -->
 
