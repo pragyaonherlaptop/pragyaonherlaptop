@@ -27,9 +27,9 @@ i'm particularly interested in opportunities across technology, product, growth,
 ## 02 · my repo galaxy .𖥔 ݁ ˖
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/galaxy.svg?v=20261215">
-  <source media="(prefers-color-scheme: light)" srcset="assets/galaxy-light.svg?v=20261215">
-  <img src="assets/galaxy.svg?v=20261215" alt="My repositories drawn as planets" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/galaxy.svg?v=20261216">
+  <source media="(prefers-color-scheme: light)" srcset="assets/galaxy-light.svg?v=20261216">
+  <img src="assets/galaxy.svg?v=20261216" alt="My repositories drawn as planets" width="100%">
 </picture>
 
 <sub>planet size = commits this year · color = main language · little stars = commits · rebuilt every night</sub>
@@ -41,9 +41,9 @@ i'm particularly interested in opportunities across technology, product, growth,
 <a href="https://github.com/pragyaonherlaptop/hananinatte"><b>hananinatte</b></a> · 24 commits · C<br>
 <a href="https://github.com/pragyaonherlaptop/everytime-clock"><b>everytime-clock</b></a> · 13 commits · JavaScript<br>
 <a href="https://github.com/pragyaonherlaptop/galaxiousa"><b>galaxiousa</b></a> · 8 commits · CSS<br>
+<a href="https://github.com/pragyaonherlaptop/multi-ai-collaboration-pipeline"><b>multi-ai-collaboration-pipeline</b></a> · 2 commits · JavaScript<br>
 <a href="https://github.com/pragyaonherlaptop/review-ledger"><b>review-ledger</b></a> · 2 commits · Python<br>
-<a href="https://github.com/pragyaonherlaptop/Musical-Match-Saga"><b>Musical-Match-Saga</b></a> · 1 commits · JavaScript<br>
-<a href="https://github.com/pragyaonherlaptop/agentest"><b>agentest</b></a> · 1 commits · Python
+<a href="https://github.com/pragyaonherlaptop/ai-resources"><b>ai-resources</b></a> · 1 commits · JavaScript
 </sub>
 <!-- PLANETS:END -->
 
